@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "5.3",
+  "versionCode": 9,
+  "versionName": "5.4",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "407e05d9db8cedcb40339e9c53a52a9550c17f356eccd9bf770ca34f761183b8",
-  "notes": "육효 득괘 방식 선택(시간·시초·동전)과 간략한 득괘 연출 추가"
+  "sha256": "8ed15c8acbec6497654ad408c144b86e7ec330d21ed4fd7ad4bb0f4ad67be093",
+  "notes": "v5.4: 원전 대조 반영 — 육임 귀인(六壬大全)·자미 안성(紫微斗數全書)·당사주(민족문화대백과)·조후(窮通寶鑑)·격국(子平眞詮) 근거화, 주역 괘사·효사와 숙요·육임·자미·기문 원문 인용, 태을신수 세계 추가, 전문가 화면 득괘 버튼"
 }
