@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "5.6",
+  "versionCode": 12,
+  "versionName": "5.7",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "c24d25229298a7fafb9dde1cc72dfccd9bc5ffb0d66dbbce0ee0ef44c046e077",
-  "notes": "v5.6: 태을 歲計의 해 경계를 『太乙金鏡式經』 「所求年天正十一月經朔」에 따라 음력 11월 초하루로 수정 (이전에는 양력 1월 1일)"
+  "sha256": "cf601619423de5ea33d43039b91af315613a427247c13661c6c2a57c08a8e084",
+  "notes": "v5.7: 육임 낮·밤 귀인을 『六壬大全』 권11에 따라 실제 일출·일몰로 판정, 윤달생 처리 원전 근거 표시(자미=全書 다음달, 숙요·매화·토정=원문 규정 없어 본달로 셈)"
 }
