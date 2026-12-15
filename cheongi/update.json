@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "5.5",
+  "versionCode": 11,
+  "versionName": "5.6",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "54b60caf3ac49d62d86cbffdcc85d7cd5b062521ec3c37a7dc2cad6076374c47",
-  "notes": "v5.5: 개운 조언을 『禮記』 月令 오행 배속으로 교체, 격국 카드에 『子平眞詮』 원문, 매화·육효에 大象傳, 기문 8신 煙波釣叟歌 근거, 역마·도화 三命通會 대조, 숙요경 인용 정자 변환"
+  "sha256": "c24d25229298a7fafb9dde1cc72dfccd9bc5ffb0d66dbbce0ee0ef44c046e077",
+  "notes": "v5.6: 태을 歲計의 해 경계를 『太乙金鏡式經』 「所求年天正十一月經朔」에 따라 음력 11월 초하루로 수정 (이전에는 양력 1월 1일)"
 }
