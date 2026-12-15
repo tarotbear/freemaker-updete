@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "5.2",
+  "versionCode": 8,
+  "versionName": "5.3",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "0188e346a35ba7e740725fedff32ce3613b9523b46b18ac55b6f4f9a29ee4f4b",
-  "notes": "토정비결 조견표·144괘 원문, 2051년 이후 음력·절기 천문 계산, 28수 거성 좌표, 육임 섭해법 원전 교정, 시초법 득괘 추가, 자동 업데이트"
+  "sha256": "407e05d9db8cedcb40339e9c53a52a9550c17f356eccd9bf770ca34f761183b8",
+  "notes": "육효 득괘 방식 선택(시간·시초·동전)과 간략한 득괘 연출 추가"
 }
