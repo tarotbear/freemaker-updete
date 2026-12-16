@@ -1,0 +1,8 @@
+{
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "apk": "tarot/tagomi-tarot.apk",
+  "sha256": "6f5700b0710003368e70f3238982210209eed7b261c4684d0557bd3dd052f8e9",
+  "size": 12108813,
+  "notes": "v1.2.0: 자동 업데이트를 공개 배포 저장소 방식으로 변경 (토큰 필요 없음)"
+}
