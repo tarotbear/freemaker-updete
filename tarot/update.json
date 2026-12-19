@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.0",
+  "versionCode": 5,
+  "versionName": "1.3.0",
   "apk": "tarot/tagomi-tarot.apk",
-  "sha256": "6f5700b0710003368e70f3238982210209eed7b261c4684d0557bd3dd052f8e9",
-  "size": 12108813,
-  "notes": "v1.2.0: 자동 업데이트를 공개 배포 저장소 방식으로 변경 (토큰 필요 없음)"
+  "sha256": "5729bd45d11e8251ff80c7f393de1cfac0f1c68f2d5a01888aac6fa3902b9f2b",
+  "size": 12123408,
+  "notes": "v1.3.0: 마법사 곰 타곰이가 해석을 도와줘요 — 리딩 노트의 [타곰이에게 해석 듣기], 기록의 [타곰이 해석]"
 }
