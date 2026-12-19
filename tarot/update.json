@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.0",
+  "versionCode": 6,
+  "versionName": "1.4.0",
   "apk": "tarot/tagomi-tarot.apk",
-  "sha256": "5729bd45d11e8251ff80c7f393de1cfac0f1c68f2d5a01888aac6fa3902b9f2b",
-  "size": 12123408,
-  "notes": "v1.3.0: 마법사 곰 타곰이가 해석을 도와줘요 — 리딩 노트의 [타곰이에게 해석 듣기], 기록의 [타곰이 해석]"
+  "sha256": "379bfa1dd4dfffa298d1df3b886abff159fcae7429488bcea93fbb25c8c185e4",
+  "size": 12146877,
+  "notes": "v1.4.0: 타곰이 AI — 질문을 알아듣고 카드 기운을 저울질해 판단과 근거를 보여 줘요. 안내창에서 타곰이에게 직접 물어볼 수 있어요."
 }
