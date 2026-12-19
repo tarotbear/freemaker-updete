@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
+  "versionCode": 7,
+  "versionName": "1.5.0",
   "apk": "tarot/tagomi-tarot.apk",
-  "sha256": "379bfa1dd4dfffa298d1df3b886abff159fcae7429488bcea93fbb25c8c185e4",
-  "size": 12146877,
-  "notes": "v1.4.0: 타곰이 AI — 질문을 알아듣고 카드 기운을 저울질해 판단과 근거를 보여 줘요. 안내창에서 타곰이에게 직접 물어볼 수 있어요."
+  "sha256": "8a618bfe024920fafa1c9ce52c7db5878ae0d3b7780be8c657c005c1c512ef53",
+  "size": 12151405,
+  "notes": "v1.5.0: 타곰이 풀이가 더 자세해졌어요 — 종합 풀이, 카드 사이 연결, 반대 면 비교, 확신 정도, 1년운 좋은 달·조심할 달, 대화에서 '총평'·'더 자세히'"
 }
