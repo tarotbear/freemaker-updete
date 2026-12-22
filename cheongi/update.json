@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "6.2",
+  "versionCode": 18,
+  "versionName": "6.3",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "fc43e10d7ad5566754b4aeed254b76503018597ff57982fd5d6eec12cd5b5a9b",
-  "notes": "v6.2: 현대 학술 논문 근거 반영(자시·진태양시, 원진·백호·신살 비중), 12신살 星學大成 출처, 암록·공록 추가"
+  "sha256": "bf25eebdb2d13d40b64497290ca2e4b45993d59f8bf3692bdcc465152f63d94a",
+  "notes": "v6.3: 학술 자료 추가 반영(강약·용신·대운·12운성·삼재·입춘·사여·토정·당사주·하락), 삼재 표시"
 }
