@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "6.11",
+  "versionCode": 27,
+  "versionName": "6.12",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "89c963ebf19176ee32a204a27400bec71a5c5fae3132c9e852e0eb8115fa3c11",
-  "notes": "v6.11: 토정비결 작괘법 차이 명시, 육효 64괘 增删卜易 대조"
+  "sha256": "9f8a41649153fbe45518b674a46840bcedd417ffa13225e96a3ca89aace7493f",
+  "notes": "v6.12: 육효 왕상휴수사(火珠林)와 일진 극 관계 수정"
 }
