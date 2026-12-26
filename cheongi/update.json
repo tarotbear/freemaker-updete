@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "6.7",
+  "versionCode": 23,
+  "versionName": "6.8",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "e4381fce26deb6a02f598f5074eb79917502d56a83c42d3a4e6cf8ca84a6ada2",
-  "notes": "v6.7: 대육임 팔전과·별책과 판정 수정 (六壬大全 예제 26개 삼전 전부 일치)"
+  "sha256": "3c901091b06fa66e15f030f2b42f98ec2e56a2b2fc0265707cdd0bb20c58205e",
+  "notes": "v6.8: 기문 격국을 奇門寶鑑·統宗·旨歸와 대조, 이설(丁 艮宮 입묘·시간입묘 개정본·격형 좁은 해석) 참고 표시"
 }
