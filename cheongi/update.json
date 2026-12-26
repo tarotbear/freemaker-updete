@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "6.8",
+  "versionCode": 24,
+  "versionName": "6.9",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "3c901091b06fa66e15f030f2b42f98ec2e56a2b2fc0265707cdd0bb20c58205e",
-  "notes": "v6.8: 기문 격국을 奇門寶鑑·統宗·旨歸와 대조, 이설(丁 艮宮 입묘·시간입묘 개정본·격형 좁은 해석) 참고 표시"
+  "sha256": "a1b0880ec119185196429d10feb3fa43e9c5ccbdfed24cc33cee64c00b5584dd",
+  "notes": "v6.9: 저장 명식 진태양시, 1954·1961 표준시, 대운 개월, 시간 모름 시진, 베이징 질문 시각, 보관함, 건의 날짜 수정"
 }
