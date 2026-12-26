@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "6.4",
+  "versionCode": 20,
+  "versionName": "6.5",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "63c60f57a46d5ecfbfa6170d4255851fcb2399b407700ef24b9f1dbb108db7e8",
-  "notes": "v6.4: 근거 자료 화면(원전·조선 사료·논문 62건), 태원(三命通會 300일법), 천세력 야자시 사료, 張果星宗 자기 산법 기록"
+  "sha256": "e6023a1977c37ffd2f9d9aabdb74097f394bdf9031082e66d64bdd89145a4ddd",
+  "notes": "v6.5: 기문둔갑 격국 판정(煙波釣叟歌 원문 조건 30여 종)과 구성 왕상"
 }
