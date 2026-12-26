@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "6.10",
+  "versionCode": 26,
+  "versionName": "6.11",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "99ac374596244b813205f632ece117da30efd7d049aaa7d97617a317f44e7d1d",
-  "notes": "v6.10: 칠정 JPL 대조 결과 표시, 대육임 일출·일몰을 현지 시각으로"
+  "sha256": "89c963ebf19176ee32a204a27400bec71a5c5fae3132c9e852e0eb8115fa3c11",
+  "notes": "v6.11: 토정비결 작괘법 차이 명시, 육효 64괘 增删卜易 대조"
 }
