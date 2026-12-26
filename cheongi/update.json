@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "6.6",
+  "versionCode": 22,
+  "versionName": "6.7",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "298b11a04bcbdbdf02198052c44d452437aac24c5d5724f64b01ed43edbdd978",
-  "notes": "v6.6: 체계별 실제 대조 감사 — 자미두수 현대 통행 모드 추가(iztro와 일치), 구성·매화·육효·사주 대조 확인"
+  "sha256": "e4381fce26deb6a02f598f5074eb79917502d56a83c42d3a4e6cf8ca84a6ada2",
+  "notes": "v6.7: 대육임 팔전과·별책과 판정 수정 (六壬大全 예제 26개 삼전 전부 일치)"
 }
