@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "6.5",
+  "versionCode": 21,
+  "versionName": "6.6",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "e6023a1977c37ffd2f9d9aabdb74097f394bdf9031082e66d64bdd89145a4ddd",
-  "notes": "v6.5: 기문둔갑 격국 판정(煙波釣叟歌 원문 조건 30여 종)과 구성 왕상"
+  "sha256": "298b11a04bcbdbdf02198052c44d452437aac24c5d5724f64b01ed43edbdd978",
+  "notes": "v6.6: 체계별 실제 대조 감사 — 자미두수 현대 통행 모드 추가(iztro와 일치), 구성·매화·육효·사주 대조 확인"
 }
