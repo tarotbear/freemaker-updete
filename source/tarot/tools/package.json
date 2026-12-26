@@ -1,0 +1,11 @@
+{
+  "name": "tagomi-tarot-tools",
+  "private": true,
+  "description": "웹 리소스 빌드 도구 (Tailwind, 글꼴)",
+  "scripts": { "build": "bash build_web.sh" },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "@fontsource/cinzel": "^5.1.0",
+    "@fontsource/noto-serif-kr": "^5.1.0"
+  }
+}

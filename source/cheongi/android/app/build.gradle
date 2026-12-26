@@ -1,0 +1,42 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'kr.personal.cheongi'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'kr.personal.cheongi'
+        minSdk 24
+        targetSdk 35
+        versionCode 24
+        versionName '6.9'
+        // 자동 업데이트: 공개 저장소의 파일을 raw 주소로 읽는다 (토큰 불필요)
+        buildConfigField 'String', 'UPDATE_BASE', '"https://raw.githubusercontent.com/tarotbear/freemaker-updete/main/"'
+    }
+    buildFeatures { buildConfig true }
+
+    signingConfigs {
+        release {
+            storeFile rootProject.file('keystore/cheongi.jks')
+            storePassword System.getenv('CHEONGI_KS_PASS')
+            keyAlias 'cheongi'
+            keyPassword System.getenv('CHEONGI_KS_PASS')
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+    // 웹 화면(../web)을 그대로 앱 assets 로 포함
+    sourceSets { main { assets.srcDirs = ['../../web'] } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+}

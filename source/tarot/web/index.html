@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070612" />
+  <title>타곰이 연구소 — 78카드 타로 스튜디오</title>
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body class="font-sans antialiased">
+  <img id="imgCardBack" src="img/card-back.jpg" alt="" class="hidden" />
+
+  <header class="sticky top-0 z-40 glass-panel border-b border-gold-500/30 px-3 py-2 safe-top">
+    <div class="max-w-3xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-gold-400 via-gold-500 to-amber-700 p-0.5 flex items-center justify-center">
+          <div class="w-full h-full bg-midnight-950 rounded-[10px] flex items-center justify-center text-base">🐻‍❄️</div>
+        </div>
+        <div>
+          <h1 class="font-serif text-base font-bold tracking-wide text-gold-300 leading-tight">타곰이 연구소</h1>
+          <p class="text-[10px] text-slate-400 font-display tracking-widest">TAGOMI TAROT LAB</p>
+        </div>
+      </div>
+      <button id="btnSound" type="button" class="px-2.5 py-1.5 rounded-lg text-xs bg-midnight-900 text-slate-300 border border-slate-700/70" aria-label="효과음">🔊</button>
+    </div>
+  </header>
+
+  <div id="appScaleRoot">
+  <main class="max-w-3xl mx-auto px-3 pt-3 pb-28 space-y-3.5">
+
+    <!-- ===================================================== 리딩 -->
+    <div id="updateBanner" class="hidden glass-panel rounded-2xl p-3 border-gold-400/60 space-y-2">
+      <div class="flex items-center justify-between gap-2">
+        <span class="text-sm font-serif font-bold text-gold-300">✨ 새 버전 <span id="bannerVersion"></span></span>
+        <button id="btnBannerClose" type="button" class="text-xs text-slate-400 px-2">나중에</button>
+      </div>
+      <p id="bannerNotes" class="text-xs text-slate-300 whitespace-pre-line max-h-24 overflow-y-auto"></p>
+      <div class="flex items-center gap-2">
+        <button id="btnBannerInstall" type="button" class="btn-main flex-1">⬇ 업데이트</button>
+        <span id="bannerProgress" class="text-xs text-gold-300 w-28 text-right"></span>
+      </div>
+    </div>
+
+    <div id="viewReading" class="space-y-3.5">
+
+      <!-- 1. 스프레드와 질문 -->
+      <section id="secSetup" class="glass-panel rounded-2xl p-3 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-sm font-serif font-bold text-gold-300">✦ 스프레드</span>
+          <div class="flex text-xs bg-midnight-950/80 p-1 rounded-lg border border-slate-800" role="tablist">
+            <button type="button" data-group="tagomi" class="spread-group-btn px-3 py-1 rounded-md">타곰이 모드</button>
+            <button type="button" data-group="basic" class="spread-group-btn px-3 py-1 rounded-md">기본 스프레드</button>
+          </div>
+        </div>
+        <div id="spreadButtons" class="flex flex-wrap gap-1.5"></div>
+        <p id="spreadDesc" class="text-xs text-amber-200/85"></p>
+        <div class="flex items-center gap-2 bg-midnight-950/85 border border-gold-500/25 rounded-xl px-3 py-2">
+          <span class="text-gold-400 text-sm shrink-0">✦ 질문</span>
+          <input id="questionInput" type="text" maxlength="200" placeholder="마음속 질문을 떠올리거나 적어 보세요" class="w-full bg-transparent text-sm text-amber-50 placeholder-slate-500 focus:outline-none" />
+        </div>
+      </section>
+
+      <!-- 2. 셔플 테이블 -->
+      <section id="secTable" class="glass-panel rounded-2xl p-2.5 space-y-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+          <div class="flex items-center gap-2">
+            <span id="tableDot" class="w-2 h-2 rounded-full bg-gold-400"></span>
+            <span id="tableHeadline" class="text-sm font-serif font-bold text-gold-300">덱이 테이블 가운데에 놓여 있습니다</span>
+          </div>
+          <span id="deckInfo" class="text-[11px] text-slate-400"></span>
+        </div>
+        <canvas id="tableCanvas" class="w-full rounded-xl border border-gold-500/35 block"></canvas>
+        <p id="tableHint" class="text-xs text-amber-100/80 text-center px-2">워시를 시작하면 테이블 위에서 카드를 문질러 섞습니다. 손가락으로 테이블을 문질러 직접 섞을 수도 있어요.</p>
+        <div class="flex items-center gap-2 px-1">
+          <span class="text-[11px] text-slate-400 shrink-0">섞임</span>
+          <div class="flex-1 h-2 rounded-full bg-midnight-800 overflow-hidden"><div id="mixBar" class="h-full bg-gradient-to-r from-amber-600 to-gold-300" style="width:0%"></div></div>
+          <span id="mixLabel" class="text-[11px] font-mono text-gold-300 w-10 text-right">0%</span>
+        </div>
+        <div class="grid grid-cols-3 gap-1.5">
+          <button id="btnWash" type="button" class="btn-op">🖐 워시 시작</button>
+          <button id="btnOverhand" type="button" class="btn-op">🤲 오버핸드</button>
+          <button id="btnCut" type="button" class="btn-op">✂️ 3단 컷</button>
+          <button id="btnRiffle" type="button" class="btn-op">🔀 리플</button>
+          <button id="btnAuto" type="button" class="btn-op">✨ 자동 셔플</button>
+          <button id="btnSpread" type="button" class="btn-main">🎴 펼치기</button>
+        </div>
+        <p id="shuffleLog" class="text-[11px] text-slate-400 leading-relaxed px-1 min-h-[1rem]"></p>
+      </section>
+
+      <!-- 3. 반원 펼침에서 고르기 -->
+      <section id="secFan" class="glass-panel rounded-2xl p-2.5 hidden">
+        <div class="flex items-center justify-between gap-2 pb-2 border-b border-gold-500/20">
+          <h2 class="font-serif font-bold text-sm text-gold-300">카드를 터치해 고르세요 <span class="text-[11px] text-slate-400 font-sans font-normal">(다시 터치하면 취소)</span></h2>
+          <button id="btnBackToTable" type="button" class="px-2.5 py-1 rounded-lg text-[11px] bg-midnight-900 text-slate-300 border border-slate-700 shrink-0">🔄 다시 섞기</button>
+        </div>
+        <div id="fanStage" class="relative w-full h-[190px] sm:h-[250px] mt-2 overflow-hidden rounded-xl bg-gradient-to-b from-midnight-950/60 via-midnight-900/50 to-midnight-950/90 border border-gold-500/20 select-none">
+          <div id="fanCards" class="relative w-full h-full"></div>
+          <div class="absolute left-1/2 bottom-1.5 -translate-x-1/2 z-[200] pointer-events-none">
+            <div id="fanToast" class="px-2.5 py-0.5 rounded-full bg-midnight-950/90 border border-gold-500/40 text-[11px] text-gold-300 font-serif whitespace-nowrap">✦ 마음이 가는 카드를 고르세요 ✦</div>
+          </div>
+        </div>
+        <div class="mt-2 bg-midnight-950/95 border border-gold-500/30 rounded-xl p-2.5 space-y-2">
+          <div class="flex items-center gap-2">
+            <span class="text-[11px] font-mono text-gold-300/80">1</span>
+            <input id="fanSlider" type="range" min="1" max="78" value="39" class="w-full accent-amber-400" />
+            <span class="text-[11px] font-mono text-gold-300/80">78</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="btnPickFocused" type="button" class="flex-1 btn-op">✦ 선택</button>
+            <button id="btnConfirm" type="button" class="flex-1 btn-main" disabled>✓ 선택 확정</button>
+          </div>
+          <div id="pickChips" class="flex flex-wrap gap-1.5 text-xs"></div>
+        </div>
+      </section>
+
+      <!-- 4. 리딩 보드 -->
+      <section id="secBoard" class="glass-panel rounded-2xl p-3 hidden">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-gold-500/20">
+          <div>
+            <h2 id="boardTitle" class="font-serif font-bold text-base text-gold-300">리딩 보드</h2>
+            <p id="boardQuestion" class="text-xs text-amber-200/90 mt-0.5"></p>
+          </div>
+          <button id="btnFlipAll" type="button" class="btn-main px-3">✨ 모두 뒤집기</button>
+        </div>
+        <div id="boardLayout" class="relative mx-auto mt-3"></div>
+        <div id="readingPanel" class="hidden mt-4 pt-3 border-t border-gold-500/25 space-y-3">
+          <h3 class="font-serif font-bold text-base text-gold-300">📜 리딩 노트</h3>
+          <div id="navInvite" class="flex items-start gap-2">
+            <div id="navInviteBear" class="bear w-16 h-20"></div>
+            <div class="flex-1 min-w-0 space-y-2">
+              <div id="navInviteText" class="nav-bubble">카드 뜻만 보고 이어 읽기 어렵다면 타곰이가 자리와 흐름을 짚어 줄게요.</div>
+              <button id="btnNavStart" type="button" class="btn-main w-full">🔮 타곰이에게 해석 듣기</button>
+            </div>
+          </div>
+          <div id="readingList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+          <div id="readingSummary" class="bg-gradient-to-br from-indigo-950/90 via-midnight-900 to-midnight-950 p-4 rounded-2xl border border-gold-500/40 text-sm leading-relaxed text-amber-50/95"></div>
+          <label class="block">
+            <span class="text-xs text-gold-300 font-serif font-bold">✎ 나의 해석 메모</span>
+            <textarea id="memoInput" rows="4" maxlength="20000" class="mt-1 w-full bg-midnight-950/90 border border-gold-500/30 rounded-xl p-3 text-sm text-amber-50 focus:outline-none focus:border-gold-400" placeholder="카드를 보고 떠오른 해석을 적어 두세요"></textarea>
+          </label>
+          <div class="grid grid-cols-3 gap-1.5">
+            <button id="btnSaveReading" type="button" class="btn-main">💾 저장</button>
+            <button id="btnShareReading" type="button" class="btn-op">📤 공유</button>
+            <button id="btnNewReading" type="button" class="btn-op">🔮 새 리딩</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================== 카드 사전 -->
+    <div id="viewDict" class="hidden space-y-3">
+      <section class="glass-panel rounded-2xl p-3 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-serif font-bold text-base text-gold-300">📖 카드 사전</h2>
+          <span class="text-[11px] text-slate-400">직접 정리한 78장 키워드</span>
+        </div>
+        <div id="dictTabs" class="flex flex-wrap gap-1.5 text-xs"></div>
+        <input id="dictSearch" type="search" placeholder="카드 이름이나 키워드로 찾기" class="w-full bg-midnight-950/85 border border-gold-500/25 rounded-xl px-3 py-2 text-sm text-amber-50 placeholder-slate-500 focus:outline-none" />
+        <div id="dictGrid" class="grid grid-cols-4 sm:grid-cols-6 gap-2"></div>
+      </section>
+    </div>
+
+    <!-- ===================================================== 기록 -->
+    <div id="viewHistory" class="hidden space-y-3">
+      <section class="glass-panel rounded-2xl p-3 space-y-3">
+        <h2 class="font-serif font-bold text-base text-gold-300">🗂 리딩 기록</h2>
+        <div id="historyList" class="space-y-2"></div>
+      </section>
+    </div>
+
+    <!-- ===================================================== 설정 -->
+    <div id="viewSettings" class="hidden space-y-3">
+      <section class="glass-panel rounded-2xl p-4 space-y-4 text-sm">
+        <h2 class="font-serif font-bold text-base text-gold-300">⚙️ 설정</h2>
+        <label class="flex items-center justify-between gap-3"><span>효과음</span><input id="optSound" type="checkbox" class="w-5 h-5 accent-amber-400" /></label>
+        <label class="flex items-center justify-between gap-3"><span>진동</span><input id="optVibrate" type="checkbox" class="w-5 h-5 accent-amber-400" /></label>
+        <label class="flex items-center justify-between gap-3"><span>역방향 사용<br/><span class="text-[11px] text-slate-400">끄면 뒤집혀 나온 카드도 정방향으로 읽습니다</span></span><input id="optReversed" type="checkbox" class="w-5 h-5 accent-amber-400" /></label>
+        <div class="space-y-2">
+          <div class="flex items-center justify-between"><span>화면 배율</span><span id="zoomLabel" class="font-mono text-gold-300">100%</span></div>
+          <input id="optZoom" type="range" min="75" max="125" step="5" value="100" class="w-full accent-amber-400" />
+        </div>
+        <div class="border-t border-slate-800 pt-3 space-y-2">
+          <p class="text-xs text-slate-300 leading-relaxed">덱은 실제 덱처럼 지난 셔플 상태가 그대로 남습니다. 리딩에 쓴 카드는 덱 맨 위로 돌아갑니다.</p>
+          <button id="btnResetDeck" type="button" class="btn-op w-full">🆕 새 덱으로 바꾸기 (정리된 순서, 모두 정방향)</button>
+        </div>
+        <div id="updateBox" class="border-t border-slate-800 pt-3 space-y-2">
+          <div class="flex items-center justify-between"><span class="font-bold text-gold-300">앱 업데이트</span><span id="updVersion" class="text-[11px] text-slate-400"></span></div>
+          <p id="updWebOnly" class="hidden text-[11px] text-slate-400">설치한 앱에서만 쓸 수 있습니다.</p>
+          <div id="updControls" class="space-y-2">
+            <label class="flex items-center justify-between gap-3"><span>앱을 켤 때 자동 확인</span><input id="updAuto" type="checkbox" class="w-5 h-5 accent-amber-400" /></label>
+            <button id="btnUpdCheck" type="button" class="btn-main w-full">지금 확인</button>
+            <p id="updStatus" class="text-xs text-amber-100/90 whitespace-pre-line"></p>
+          </div>
+        </div>
+        <div class="border-t border-slate-800 pt-3 text-[11px] text-slate-400 leading-relaxed space-y-1">
+          <p>카드 뜻: 사용자가 직접 정리한 키워드 (타로교재1 메이저와 리딩법, 타로교안 마이너편)</p>
+          <p>카드 그림: 라이더-웨이트-스미스 덱(1909) 스캔, tarot-json 데이터셋(MIT)</p>
+          <p id="appVersion">버전 1.0.0</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  </div>
+
+  <!-- 아래 메뉴 -->
+  <nav class="fixed bottom-0 inset-x-0 z-40 glass-panel border-t border-gold-500/30 safe-bottom">
+    <div class="max-w-3xl mx-auto grid grid-cols-4 text-[11px]">
+      <button type="button" data-view="viewReading" class="nav-btn">🔮<span>리딩</span></button>
+      <button type="button" data-view="viewDict" class="nav-btn">📖<span>카드 사전</span></button>
+      <button type="button" data-view="viewHistory" class="nav-btn">🗂<span>기록</span></button>
+      <button type="button" data-view="viewSettings" class="nav-btn">⚙️<span>설정</span></button>
+    </div>
+  </nav>
+
+  <!-- 카드 상세 창 -->
+  <div id="cardModal" class="fixed inset-0 z-50 bg-black/85 hidden items-center justify-center p-4">
+    <div class="glass-panel rounded-2xl max-w-md w-full max-h-[88vh] overflow-y-auto p-4 space-y-3">
+      <div class="flex items-start justify-between gap-2">
+        <div>
+          <h3 id="modalTitle" class="font-serif font-bold text-lg text-gold-300"></h3>
+          <p id="modalSub" class="text-xs text-slate-400 font-display"></p>
+        </div>
+        <button id="btnModalClose" type="button" class="px-2.5 py-1 rounded-lg text-xs bg-slate-800 text-slate-200 shrink-0">닫기 ✕</button>
+      </div>
+      <img id="modalImg" alt="" class="w-40 mx-auto rounded-lg border border-gold-500/50 shadow-xl" />
+      <div id="modalBody" class="space-y-3 text-sm"></div>
+    </div>
+  </div>
+
+  <div id="navSheet" class="hidden fixed inset-x-0 bottom-0 z-[45] safe-bottom">
+    <div class="max-w-3xl mx-auto glass-panel border-gold-400/50 rounded-t-3xl shadow-2xl shadow-black/70 px-3 pt-2.5 pb-3">
+      <div class="flex items-center gap-2 mb-2">
+        <span id="navTitle" class="flex-1 min-w-0 truncate font-serif font-bold text-gold-300 text-sm"></span>
+        <span id="navCount" class="text-[11px] text-slate-400"></span>
+        <button id="btnNavClose" type="button" class="w-8 h-8 rounded-full text-slate-300 bg-midnight-800 border border-slate-700" aria-label="닫기">✕</button>
+      </div>
+      <div class="flex items-start gap-2">
+        <div id="navBear" class="bear w-[72px] h-[90px]"></div>
+        <div id="navBubble" class="nav-bubble flex-1 min-w-0 max-h-[38vh] overflow-y-auto"></div>
+      </div>
+      <div class="grid grid-cols-3 gap-1.5 mt-2.5">
+        <button id="btnNavPrev" type="button" class="btn-op">◀ 이전</button>
+        <button id="btnNavMemo" type="button" class="btn-op">✎ 메모에 담기</button>
+        <button id="btnNavNext" type="button" class="btn-main">다음 ▶</button>
+      </div>
+      <div id="navChips" class="flex gap-1.5 overflow-x-auto mt-2 pb-0.5"></div>
+      <form id="navAskForm" class="flex gap-1.5 mt-1.5" autocomplete="off">
+        <input id="navAsk" type="text" maxlength="80" enterkeyhint="send" placeholder="타곰이에게 물어보기 (예: 언제쯤? 2번 카드는?)" class="flex-1 min-w-0 bg-midnight-950/90 border border-gold-500/30 rounded-xl px-3 py-2 text-sm text-amber-50 focus:outline-none focus:border-gold-400" />
+        <button type="submit" class="btn-main px-4">묻기</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="fixed left-1/2 -translate-x-1/2 bottom-24 z-[60] px-4 py-2 rounded-full bg-gold-500 text-midnight-950 text-sm font-bold shadow-lg hidden"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

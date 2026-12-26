@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { -webkit-tap-highlight-color: transparent; }
+  html { background: #05040c; }
+  body {
+    background: radial-gradient(circle at 50% 0%, #1d153b 0%, #0b081a 900px, #05040c 1600px);
+    color: #f4efe6; min-height: 100vh; overflow-x: hidden;
+    -webkit-user-select: none; user-select: none;
+  }
+  input, textarea { -webkit-user-select: text; user-select: text; }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+}
+
+@layer components {
+  /* 흐림(blur) 효과는 휴대폰에서 스크롤을 무겁게 해서 쓰지 않는다 */
+  .glass-panel { background: rgba(15, 12, 32, .94); border: 1px solid rgba(212, 175, 55, .26); }
+  .safe-top { padding-top: max(.5rem, env(safe-area-inset-top)); }
+  .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+  .btn-op { @apply px-2 py-2.5 rounded-xl text-xs font-serif font-bold bg-midnight-800 text-gold-300 border border-gold-500/40 active:scale-95 transition; }
+  .btn-main { @apply px-2 py-2.5 rounded-xl text-xs font-serif font-bold bg-gradient-to-r from-gold-400 via-gold-500 to-amber-500 text-midnight-950 shadow-lg shadow-gold-500/20 active:scale-95 transition; }
+  .chip { @apply px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 bg-midnight-950/80 border border-slate-700 transition; }
+  .chip.is-active { @apply bg-gold-500 text-midnight-950 border-gold-400 font-bold; }
+  .spread-group-btn { @apply text-slate-400; }
+  .spread-group-btn.is-active { @apply bg-gold-500/20 text-gold-300 font-bold; }
+  .nav-btn { @apply flex flex-col items-center gap-0.5 py-2 text-slate-400 text-base; }
+  .nav-btn span { @apply text-[11px]; }
+  .nav-btn.is-active { @apply text-gold-300; }
+  .kw { @apply px-2 py-0.5 rounded-md text-[11px] border; }
+  .kw-up { @apply bg-emerald-500/10 text-emerald-200 border-emerald-400/30; }
+  .kw-rev { @apply bg-amber-500/10 text-amber-200 border-amber-400/30; }
+  .kw-neg { @apply bg-rose-500/10 text-rose-200 border-rose-400/30; }
+
+  .fan-card { position: absolute; transform-origin: 50% 100%; border-radius: 4px; border: 1px solid rgba(212,175,55,.5);
+    background-size: cover; background-position: center; box-shadow: 0 2px 6px rgba(0,0,0,.6);
+    transition: transform .18s cubic-bezier(.2,.9,.3,1), border-color .15s; cursor: pointer; }
+  .fan-card.is-focus { border-color: #f9e498; }
+  .fan-card.is-picked { border: 2px solid #fcd34d; box-shadow: 0 0 12px rgba(252,211,77,.75); }
+  .fan-badge { position: absolute; top: 2px; left: 50%; transform: translateX(-50%); min-width: 16px; height: 16px; border-radius: 9999px;
+    background: #d4af37; color: #0e0b20; font-size: 10px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  #fanToast.is-hi { @apply bg-gold-500 text-midnight-950 font-bold; }
+
+  .board-slot { position: absolute; }
+  .slot-num { position: absolute; top: -9px; left: -7px; width: 20px; height: 20px; border-radius: 9999px; background: #0e0b20;
+    border: 1px solid rgba(212,175,55,.7); color: #f9e498; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; z-index: 30; }
+  .flip-box { width: 100%; height: 100%; perspective: 900px; }
+  .flip-inner { position: relative; width: 100%; height: 100%; transition: transform .7s cubic-bezier(.22,1,.36,1); transform-style: preserve-3d; }
+  .flip-inner.is-flipped { transform: rotateY(180deg); }
+  .flip-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 6px; overflow: hidden;
+    background-size: cover; background-position: center; border: 1.5px solid rgba(212,175,55,.8); box-shadow: 0 4px 14px rgba(0,0,0,.6); }
+  .flip-front { transform: rotateY(180deg); background: #0e0b20; }
+
+  /* ---------------- 타곰이 네비게이터 */
+  .bear { position: relative; flex: none; }
+  .bear-svg { width: 100%; height: 100%; overflow: visible; }
+  .bear-all { animation: bearBob 2.8s ease-in-out infinite; transform-origin: 60px 146px; }
+  .bear-eyes { animation: bearBlink 4.6s infinite; transform-origin: 60px 75px; }
+  .bear-wand { transform-origin: 88px 118px; animation: bearWand 3.4s ease-in-out infinite; }
+  .bear-sparkle, .bear-think, .bear-mouth-open { opacity: 0; }
+  .bear-brow { opacity: 0; transition: opacity .2s; }
+  .bear.is-talking .bear-mouth-open { animation: bearTalk .26s steps(2, jump-none) infinite; }
+  .bear.is-talking .bear-mouth { opacity: 0; }
+  .bear.mood-think .bear-think { opacity: 1; animation: bearFloat 1.6s ease-in-out infinite; }
+  .bear.mood-think .bear-brow { opacity: 1; }
+  .bear.mood-think .bear-head { transform: rotate(-5deg); transform-origin: 60px 100px; }
+  .bear-head { transition: transform .35s; }
+  .bear.mood-cast .bear-wand { animation: bearCast .8s ease-out 1; }
+  .bear.mood-cast .bear-sparkle { animation: bearSpark 1s ease-out 1; }
+  .bear.mood-wave .bear-armL { animation: bearWave .5s ease-in-out 3; transform-origin: 38px 104px; }
+  @keyframes bearBob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-2.5px) } }
+  @keyframes bearBlink { 0%,92%,100% { transform: scaleY(1) } 95% { transform: scaleY(.1) } }
+  @keyframes bearWand { 0%,100% { transform: rotate(0) } 50% { transform: rotate(-6deg) } }
+  @keyframes bearTalk { 0% { opacity: 1 } 100% { opacity: 0 } }
+  @keyframes bearFloat { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-3px) } }
+  @keyframes bearCast { 0% { transform: rotate(0) } 35% { transform: rotate(-28deg) } 70% { transform: rotate(8deg) } 100% { transform: rotate(0) } }
+  @keyframes bearSpark { 0% { opacity: 0; transform: scale(.4) } 30% { opacity: 1 } 100% { opacity: 0; transform: scale(1.4) translateY(-6px) } }
+  @keyframes bearWave { 0%,100% { transform: rotate(0) } 50% { transform: rotate(32deg) } }
+  @media (prefers-reduced-motion: reduce) { .bear * { animation: none !important; } }
+
+  .nav-bubble { position: relative; background: #fbf7ef; color: #2a2036; border-radius: 16px; padding: .7rem .85rem; font-size: 13.5px; line-height: 1.6; }
+  .nav-bubble::before { content: ""; position: absolute; left: -7px; top: 22px; border: 7px solid transparent; border-left: 0; border-right-color: #fbf7ef; }
+  .nav-bubble b { color: #4b2a8a; }
+  .nav-bubble .kw-up { background: #e3f6ec; color: #13603d; border-color: #9fd9bb; }
+  .nav-bubble .kw-rev { background: #fdf0d8; color: #8a4b05; border-color: #f0c987; }
+  .nav-dim { color: #7a7286; font-size: 12px; }
+  .nav-kws { display: flex; flex-wrap: wrap; gap: 4px; margin: .4rem 0; align-items: center; }
+  .nav-ask { margin-top: .5rem; padding: .45rem .6rem; border-radius: 10px; background: #efe8ff; color: #3b2a66; font-size: 12.5px; }
+  .nav-step-in { animation: navIn .28s ease-out; }
+  @keyframes navIn { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+  .nav-chip { flex: none; padding: .3rem .65rem; border-radius: 9999px; font-size: 12px; color: #f9e498; background: rgba(212,175,55,.12); border: 1px solid rgba(212,175,55,.35); }
+  .nav-me { margin-bottom: .45rem; padding: .35rem .6rem; border-radius: 10px; background: #2e1a63; color: #f4efe6; font-size: 12.5px; display: inline-block; }
+  .nav-sec { margin-top: .35rem; }
+  .nav-sec + .nav-sec { margin-top: .6rem; padding-top: .5rem; border-top: 1px dashed #d9cfee; }
+  .nav-sec-t { font-weight: 700; color: #4b2a8a; margin-bottom: .15rem; }
+  .nav-why { margin-top: .35rem; font-size: 12.5px; color: #4a4258; }
+  .nav-meter { margin: .45rem 0 .2rem; }
+  .nav-more { margin-top: .45rem; padding-top: .4rem; border-top: 1px dashed #e2d8c6; font-size: 13px; }
+  .nav-p { margin: 0 0 .5rem; }
+  .nav-p:last-child { margin-bottom: 0; }
+  .nav-meter-bar { position: relative; height: 8px; border-radius: 9999px; background: linear-gradient(90deg, #e98b8b, #e8dcc0 50%, #7fcf9f); }
+  .nav-meter-bar i { position: absolute; top: 50%; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 9999px; background: #4b2a8a; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35); }
+  .nav-meter-lab { display: flex; justify-content: space-between; font-size: 10.5px; color: #7a7286; margin-top: 2px; }
+  .board-slot.nav-focus .flip-face { border-color: #f9e498; box-shadow: 0 0 0 2px #f9e498, 0 0 18px rgba(249,228,152,.85); }
+  .board-slot.nav-dimmed { opacity: .38; transition: opacity .25s; }
+}
