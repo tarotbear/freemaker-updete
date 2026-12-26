@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "6.12",
+  "versionCode": 28,
+  "versionName": "6.13",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "9f8a41649153fbe45518b674a46840bcedd417ffa13225e96a3ca89aace7493f",
-  "notes": "v6.12: 육효 왕상휴수사(火珠林)와 일진 극 관계 수정"
+  "sha256": "bb3f05de8cfb02735f6221ebc753f2bfc91f42c8711476f35ec2102dc9a8d257",
+  "notes": "v6.13: 태을신수 일계(日計) 추가 — 金鏡式經 실례로 검산"
 }
