@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "6.14",
+  "versionCode": 30,
+  "versionName": "6.15",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "6d8ef5ff808dedba24eeaadf1e51fcc160882ec95c904f0578913be4a98f5e87",
-  "notes": "v6.14: 음력 2월 29·30일생 입력 가능, 없는 날짜 안내"
+  "sha256": "8b335b0ac9911435d2f74f95d2f424eca66315df271cf5c834a7dcc9b2026d26",
+  "notes": "v6.15: 칠정은 출생 명반 기준(시각 모름이면 정오), 기준 시각 표시 정리"
 }
