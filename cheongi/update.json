@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "6.17",
+  "versionCode": 33,
+  "versionName": "6.18",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "a0f57c7d25e120a5031e3756996706f5ac7cf28ec0dfbb7e74f0ec4fd08c1894",
-  "notes": "v6.17: 자미두수 고정 별 등급을 실제 주성으로, 천이궁 칸 수정, 오행 비율 정확히"
+  "sha256": "bddb71a84b244709ff0ac59ed6749487f348fdf7cc92b384528bb3cc04e3ddf5",
+  "notes": "v6.18: 근거 없는 생활 조언 제거, 건강 배속을 황제내경 원문으로"
 }
