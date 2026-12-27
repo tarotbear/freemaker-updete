@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "6.32",
+  "versionCode": 48,
+  "versionName": "6.33",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "64cfd185b07d29b8151d777fff0185a1d1b58be17adfa91aff0afd8f4ea19862",
-  "notes": "태을 삼기(君基·臣基·民基) 추가 — 『太乙秘書』 규칙, 같은 책 萬曆 丁亥 기록 재현"
+  "sha256": "4bb229a6cd42b7bdaa9088811a4d04f02b5709a6e2607e64c40d0b263ace4372",
+  "notes": "구성 월반(月盤)·이달 피할 방향 추가 — 『協紀辨方書』 元經 月九星, 통합 요약에 숙요 직일"
 }
