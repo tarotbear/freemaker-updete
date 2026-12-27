@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "6.15",
+  "versionCode": 31,
+  "versionName": "6.16",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "8b335b0ac9911435d2f74f95d2f424eca66315df271cf5c834a7dcc9b2026d26",
-  "notes": "v6.15: 칠정은 출생 명반 기준(시각 모름이면 정오), 기준 시각 표시 정리"
+  "sha256": "dfc353b5e2674be3e521c0aa96c2482ae9a298f241c13ce2b5a582815e470fff",
+  "notes": "v6.16: 구성기학 길방을 생기·비화·퇴기 모두 표시"
 }
