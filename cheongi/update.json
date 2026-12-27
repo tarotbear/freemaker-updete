@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "6.16",
+  "versionCode": 32,
+  "versionName": "6.17",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "dfc353b5e2674be3e521c0aa96c2482ae9a298f241c13ce2b5a582815e470fff",
-  "notes": "v6.16: 구성기학 길방을 생기·비화·퇴기 모두 표시"
+  "sha256": "a0f57c7d25e120a5031e3756996706f5ac7cf28ec0dfbb7e74f0ec4fd08c1894",
+  "notes": "v6.17: 자미두수 고정 별 등급을 실제 주성으로, 천이궁 칸 수정, 오행 비율 정확히"
 }
