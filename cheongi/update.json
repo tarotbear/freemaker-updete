@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "6.25",
+  "versionCode": 41,
+  "versionName": "6.26",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "5ace9533fb7876db81691fd2036e68e5470c5bf1fd31a34d8cbca154b7777d6a",
-  "notes": "태을 擊·迫 판정 추가 — 『古今圖書集成』 太乙局 정의, 원문 실례 4건 재현"
+  "sha256": "6c22f97f190d21778ddd865c7bd9e16a53e3f037c6791db806bc2c0bbff2f09b",
+  "notes": "태을 대유(大游)·오복(五福)태을 추가 — 『金鏡』 산식, 원문 실례·『太乙秘書』 대조"
 }
