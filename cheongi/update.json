@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "6.13",
+  "versionCode": 29,
+  "versionName": "6.14",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "bb3f05de8cfb02735f6221ebc753f2bfc91f42c8711476f35ec2102dc9a8d257",
-  "notes": "v6.13: 태을신수 일계(日計) 추가 — 金鏡式經 실례로 검산"
+  "sha256": "6d8ef5ff808dedba24eeaadf1e51fcc160882ec95c904f0578913be4a98f5e87",
+  "notes": "v6.14: 음력 2월 29·30일생 입력 가능, 없는 날짜 안내"
 }
