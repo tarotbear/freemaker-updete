@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "6.24",
+  "versionCode": 40,
+  "versionName": "6.25",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "22b7df932c976d55afef4fc74c6604333a8da765abee3a09350a31f5a0146fce",
-  "notes": "태을 시계(時計) 추가 — 『古今圖書集成』 太乙局 시계법(甲子日 甲子時=1국, 동지 뒤 양둔·하지 뒤 음둔), 음둔 72국 원문 대조"
+  "sha256": "5ace9533fb7876db81691fd2036e68e5470c5bf1fd31a34d8cbca154b7777d6a",
+  "notes": "태을 擊·迫 판정 추가 — 『古今圖書集成』 太乙局 정의, 원문 실례 4건 재현"
 }
