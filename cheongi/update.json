@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "6.20",
+  "versionCode": 36,
+  "versionName": "6.21",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "9c1cd23fe5e70807c64438f682e02658d91c84a7595d6e07495a8cabca983d72",
-  "notes": "v6.20: 괘 풀이·월명성 해석의 근거 등급 표시"
+  "sha256": "a9835d3bd0ce7fc47dc5653e6b6934c41a252ae1b46cabb8cbfe592b2126c9fd",
+  "notes": "v6.21: 문답 답변 근거 정리, 오행 동률 모두 표시"
 }
