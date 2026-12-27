@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "6.28",
+  "versionCode": 44,
+  "versionName": "6.29",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "17efc7bac12adf833f01fb756305c26605af450eddac0ec66ab067f497ee0bb9",
-  "notes": "근거 자료 목록 정리 — 태을 圖書集成·太乙秘書 출처 추가, 구현된 항목을 미확정 칸에서 옮김"
+  "sha256": "a11d541e707cc85db96564c631b27b5a5ffd1de626164ffc0b1eee59ad2ae240",
+  "notes": "육임 복음과 중·말전 수정 — 『六壬大全』 杜傳格 조문 적용, 원문 복음 삼전 37개 재현"
 }
