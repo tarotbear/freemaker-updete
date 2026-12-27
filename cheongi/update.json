@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "6.29",
+  "versionCode": 45,
+  "versionName": "6.30",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "a11d541e707cc85db96564c631b27b5a5ffd1de626164ffc0b1eee59ad2ae240",
-  "notes": "육임 복음과 중·말전 수정 — 『六壬大全』 杜傳格 조문 적용, 원문 복음 삼전 37개 재현"
+  "sha256": "4718903d4f9689924cce38ea1d4bd275b2427cbb7cefbf5b16a5ea4a1c449fb2",
+  "notes": "숙요 직일(直日)의 수와 삼구(三九) 관계 추가 — 『宿曜經』 三九秘宿品"
 }
