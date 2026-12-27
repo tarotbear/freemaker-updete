@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "6.34",
+  "versionCode": 50,
+  "versionName": "6.35",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "710e9e3d470eb04ed333bc8e5f6c8f47e041385a3986843b456f4b04c4e11a68",
-  "notes": "구성 일가 구성(日盤 중궁) 추가 — 현대 일본 역주 통설, 구성 윤 1882~2100년 20곳 재현"
+  "sha256": "24d6c98072db20d017c160228fc22572710b0a4dbdc8675c6d88bf51af218f1b",
+  "notes": "현대 연구 반영: 신강약 판정 일치율·건강 풀이 실증 결과 표시, 오행 그래프 산출 방식 명시"
 }
