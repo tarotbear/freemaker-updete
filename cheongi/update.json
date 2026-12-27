@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "6.33",
+  "versionCode": 49,
+  "versionName": "6.34",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "4bb229a6cd42b7bdaa9088811a4d04f02b5709a6e2607e64c40d0b263ace4372",
-  "notes": "구성 월반(月盤)·이달 피할 방향 추가 — 『協紀辨方書』 元經 月九星, 통합 요약에 숙요 직일"
+  "sha256": "710e9e3d470eb04ed333bc8e5f6c8f47e041385a3986843b456f4b04c4e11a68",
+  "notes": "구성 일가 구성(日盤 중궁) 추가 — 현대 일본 역주 통설, 구성 윤 1882~2100년 20곳 재현"
 }
