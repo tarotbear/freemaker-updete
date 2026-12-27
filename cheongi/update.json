@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "6.18",
+  "versionCode": 34,
+  "versionName": "6.19",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "bddb71a84b244709ff0ac59ed6749487f348fdf7cc92b384528bb3cc04e3ddf5",
-  "notes": "v6.18: 근거 없는 생활 조언 제거, 건강 배속을 황제내경 원문으로"
+  "sha256": "ba275611335961bb665c28ec52dc644b6b5b0c34b3ca28d7dcf86f8e2a0bb639",
+  "notes": "v6.19: 일간 소개에 적천수 천간론 원문과 풀이"
 }
