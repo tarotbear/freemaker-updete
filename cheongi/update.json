@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "6.21",
+  "versionCode": 37,
+  "versionName": "6.22",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "a9835d3bd0ce7fc47dc5653e6b6934c41a252ae1b46cabb8cbfe592b2126c9fd",
-  "notes": "v6.21: 문답 답변 근거 정리, 오행 동률 모두 표시"
+  "sha256": "4dd9db473f08fbd026e4843725ce87fe452d27da4a775d2725b5cbc86cc88525",
+  "notes": "v6.22: 십신 카드와 문답 시기 문장을 근거 중심으로 정리"
 }
