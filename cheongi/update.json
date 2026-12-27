@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "6.35",
+  "versionCode": 51,
+  "versionName": "6.36",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "24d6c98072db20d017c160228fc22572710b0a4dbdc8675c6d88bf51af218f1b",
-  "notes": "현대 연구 반영: 신강약 판정 일치율·건강 풀이 실증 결과 표시, 오행 그래프 산출 방식 명시"
+  "sha256": "4b4d0fd88e2c94d4a90ff7c94c30ed3d992cdb5bfacfcd89e5641453c35376f8",
+  "notes": "오행 산출 방식별 비교표(8글자·지장간·왕상휴수) 추가"
 }
