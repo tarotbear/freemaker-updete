@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "6.19",
+  "versionCode": 35,
+  "versionName": "6.20",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "ba275611335961bb665c28ec52dc644b6b5b0c34b3ca28d7dcf86f8e2a0bb639",
-  "notes": "v6.19: 일간 소개에 적천수 천간론 원문과 풀이"
+  "sha256": "9c1cd23fe5e70807c64438f682e02658d91c84a7595d6e07495a8cabca983d72",
+  "notes": "v6.20: 괘 풀이·월명성 해석의 근거 등급 표시"
 }
