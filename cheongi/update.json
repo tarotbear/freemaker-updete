@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "6.30",
+  "versionCode": 46,
+  "versionName": "6.31",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "4718903d4f9689924cce38ea1d4bd275b2427cbb7cefbf5b16a5ea4a1c449fb2",
-  "notes": "숙요 직일(直日)의 수와 삼구(三九) 관계 추가 — 『宿曜經』 三九秘宿品"
+  "sha256": "2af8eecb59fd9e39b92a51cb9fcb1fe12451c96a7e712b36af5baff9a6fc1ba3",
+  "notes": "숙요 직일에 칠요(요일)와 감로일·금강봉일·나찰일 추가 — 『宿曜經』 秘密雜占品·七曜直日曆品"
 }
