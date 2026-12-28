@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "6.36",
+  "versionCode": 52,
+  "versionName": "6.37",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "4b4d0fd88e2c94d4a90ff7c94c30ed3d992cdb5bfacfcd89e5641453c35376f8",
-  "notes": "오행 산출 방식별 비교표(8글자·지장간·왕상휴수) 추가"
+  "sha256": "4ded63125e433528ea499f08be696c050d9aa41bcb8eec3c6a4c887ce0dcba75",
+  "notes": "사주 신강·신약 판정을 『滴天髓闡微』 衰旺 원칙(뿌리 무게)으로 교체 — 원문 52명조 중 42건 일치(이전 32건)"
 }
