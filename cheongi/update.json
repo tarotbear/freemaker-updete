@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "6.38",
+  "versionCode": 54,
+  "versionName": "6.39",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "e4f47ce859498a8132b20f7cadbe9ccefe5d93831f387b4f066e82b88cffd23c",
-  "notes": "기문 값사 표기 오류 수정, 토정비결 판본 비교 안내 추가"
+  "sha256": "7566ebafbe45dbfee9db2898d02c7d9ed2a3c260897f528f62fad160571c0a6e",
+  "notes": "강약 설명에 고전 115사례의 판단 분포(신강 58.3%·중화 5.2%) 추가"
 }
