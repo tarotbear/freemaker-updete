@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "6.41",
+  "versionCode": 57,
+  "versionName": "6.42",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "f6374bedeaf716b873119a7d1396e34ce9ccb6894ad2d6ef655ce007d5b8494e",
-  "notes": "자미 유년 표지 근거 설명 추가, 숙요 구현체 대조"
+  "sha256": "1520249fdeb235e4378e985c14842588332bf0e5d50b9b73468041b3b1240f2d",
+  "notes": "하락이수(河洛理數) 계산 추가 — 원광대 박사논문이 인용한 『河洛理數』 卷一 원문 기준, 논문 사례 9건 재현"
 }
