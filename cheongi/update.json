@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "6.42",
+  "versionCode": 58,
+  "versionName": "6.43",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "1520249fdeb235e4378e985c14842588332bf0e5d50b9b73468041b3b1240f2d",
-  "notes": "하락이수(河洛理數) 계산 추가 — 원광대 박사논문이 인용한 『河洛理數』 卷一 원문 기준, 논문 사례 9건 재현"
+  "sha256": "4aadd359f264017a7ca90420cdd1d191b8c0732e748bb654d15a61fff0dac142",
+  "notes": "하락이수: 天數·地數 강약(지극히 약함·부족·태과) 구분 추가"
 }
