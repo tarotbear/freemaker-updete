@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "6.39",
+  "versionCode": 55,
+  "versionName": "6.40",
   "apk": "cheongi/cheongi.apk",
-  "sha256": "7566ebafbe45dbfee9db2898d02c7d9ed2a3c260897f528f62fad160571c0a6e",
-  "notes": "강약 설명에 고전 115사례의 판단 분포(신강 58.3%·중화 5.2%) 추가"
+  "sha256": "022c8ad80ef0d85d7f736db1cacd2c23a094d50768f3de39a37cf713629518f7",
+  "notes": "자미두수 유년 상문·조객·백호·관부·천덕·비천삼살 추가(紫微斗數全書 卷二)"
 }
